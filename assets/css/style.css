@@ -637,6 +637,55 @@ nav.scrolled {
     letter-spacing: 0.5px;
 }
 
+/* 10. Catálogo Belleza */
+.preview-catalogo {
+    background: radial-gradient(circle at top left, rgba(123, 78, 201, 0.4), rgba(29, 26, 56, 0.92)),
+        radial-gradient(circle at bottom right, rgba(59, 111, 216, 0.3), transparent 60%);
+}
+.catalogo-layout {
+    flex-direction: column;
+    gap: 0.55rem;
+    width: 100%;
+}
+.catalogo-header {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+.catalogo-icon {
+    font-size: 2rem;
+    color: #c4b5fd;
+    filter: drop-shadow(0 0 8px rgba(167, 139, 250, 0.5));
+}
+.catalogo-header strong {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.1;
+    color: #fff;
+}
+.catalogo-header span {
+    font-size: 0.68rem;
+    color: #c7d2fe;
+}
+.catalogo-badges {
+    display: flex;
+    gap: 0.45rem;
+    font-size: 0.68rem;
+    flex-wrap: wrap;
+}
+.catalogo-pill {
+    padding: 0.16rem 0.55rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #cbd5e1;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.catalogo-pill.active {
+    background: rgba(123, 78, 201, 0.28);
+    color: #ddd6fe;
+    border-color: rgba(167, 139, 250, 0.45);
+}
+
 /* Contact */
 .contact-content {
     display: grid;
